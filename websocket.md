@@ -1,4 +1,4 @@
-# WebSocket まわり
+# WebSocket まわりの仕様
 
 ## Client(Phone) -> Server
 
