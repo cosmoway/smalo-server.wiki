@@ -25,7 +25,7 @@
 ```
 { "state" : <state> }
 ```
-<state> : `"unlock"`, `"lock"`, `"unknown"`
+`<state>` : **"unlock"**, **"lock"**, **"unknown"**
 
 ----
 
@@ -40,7 +40,7 @@
 ```
 { "state" : <state> }
 ```
-<state> : `"unlock"`, `"lock"`, `"unknown"`
+`<state>` : **"unlock"**, **"lock"**, **"unknown"**
 
 ----
 
