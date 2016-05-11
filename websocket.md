@@ -25,7 +25,7 @@
 ```
 { "state" : <state> }
 ```
-`<state>` : **"unlocked"**, **"locked"**, **"unknown"**
+`<state>` : **"unlock"**, **"lock"**, **"unknown"**
 
 ----
 
